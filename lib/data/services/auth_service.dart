@@ -73,6 +73,5 @@ class AuthService extends GetxService {
     await _storage.delete(key: 'token');
     currentUser.value = null;
     isAuthenticated.value = false;
-    Get.offAllNamed('/login');
   }
 }

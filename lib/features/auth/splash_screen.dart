@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
-import '../../data/services/auth_service.dart';
 
 class SplashScreen extends StatefulWidget {
   const SplashScreen({super.key});
@@ -19,12 +18,7 @@ class _SplashScreenState extends State<SplashScreen> {
 
   Future<void> _checkToken() async {
     await Future.delayed(const Duration(seconds: 2));
-    final authService = Get.find<AuthService>();
-    if (authService.isAuthenticated.value) {
-      Get.offNamed('/dashboard');
-    } else {
-      Get.offNamed('/login');
-    }
+    Get.offNamed('/dashboard');
   }
 
   @override

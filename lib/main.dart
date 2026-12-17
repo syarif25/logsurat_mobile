@@ -5,8 +5,6 @@ import 'package:flutter/services.dart';
 import 'package:get/get.dart';
 import 'core/theme.dart';
 import 'core/services/theme_service.dart';
-import 'features/auth/splash_screen.dart';
-import 'features/auth/login_screen.dart';
 import 'features/navigation/main_nav_screen.dart';
 import 'features/arsip/arsip_screen.dart';
 import 'features/arsip/tracking_screen.dart';
@@ -102,10 +100,8 @@ class MyApp extends StatelessWidget {
         darkTheme: AppTheme.darkTheme,
         themeMode: themeService.themeMode,
         debugShowCheckedModeBanner: false,
-        initialRoute: '/splash',
+        initialRoute: '/dashboard',
         getPages: [
-        GetPage(name: '/splash', page: () => const SplashScreen()),
-        GetPage(name: '/login', page: () => const LoginScreen()),
         GetPage(
           name: '/dashboard',
           page: () => const MainNavigationScreen(),
